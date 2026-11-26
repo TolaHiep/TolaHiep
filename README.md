@@ -1,7 +1,7 @@
 <h1 align="center">Nguyen Manh Hiep</h1>
 
 <p align="center">
-  <b>Software Engineer · Full-stack</b><br>
+  <b>Full-stack AI Engineer</b><br>
   Hanoi, Vietnam · remote-ready
 </p>
 
@@ -9,16 +9,18 @@
   <a href="https://nguyenmanhhiep.info"><img src="https://img.shields.io/badge/Portfolio-nguyenmanhhiep.info-0D6E8B?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/hiepnm2003"><img src="https://img.shields.io/badge/LinkedIn-hiepnm2003-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Hiep.work@outlook.com"><img src="https://img.shields.io/badge/Email-Hiep.work%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
+  <a href="https://smartsale.top"><img src="https://img.shields.io/badge/Live%20product-smartsale.top-1F6FEB?style=flat-square&logo=icloud&logoColor=white" alt="SmartSale"></a>
   <a href="https://app.senai.online"><img src="https://img.shields.io/badge/Live%20product-app.senai.online-E23E70?style=flat-square&logo=icloud&logoColor=white" alt="SenAI"></a>
 </p>
 
 ---
 
-I am a Software Engineer specialising in full-stack web applications and AI integration. I take a
+I am a Full-stack AI Engineer specialising in full-stack web applications and AI integration. I take a
 product from the first idea to day-to-day operation: requirements, architecture, backend and
 frontend, deployment and monitoring. The systems I have built include an online meeting room with
 real-time interpretation, admin dashboards, an OCR pipeline that fills in paperwork automatically,
-and LLM features built into business workflows.
+LLM features built into business workflows, and tool-calling AI agents that run inside guard rails
+enforced in code.
 
 When I build a system, I focus on what keeps it stable once real users arrive: clear APIs,
 consistent data, a fallback when a component fails, and automated tests reliable enough that each
@@ -76,16 +78,31 @@ routing, evaluation, and latency/cost budgets.
 
 ## Selected work
 
-### SmartSales: sales platform for small Vietnamese shops · 2026 · *personal project, private repo*
+### SmartSale: sales platform for small Vietnamese shops · 2026 · *personal project, private repo*
 
-Zalo chat, orders, calls and livestream selling in one place, with AI that suggests replies and
-reviews calls. Built on my own, from the architecture to the UI and the AI.
+Zalo, Facebook and Instagram chat, orders, calls and livestream selling in one place, with AI that
+suggests replies, reviews calls and runs the shop's Facebook page. I own the architecture, the
+backend, the UI and the AI.
 
 - 7 Node.js modules on one PostgreSQL database: each module writes only to its own schema and joins across the others, so one customer profile pulls in orders, chats and calls
 - Shared sign-in and UI frame, so a call in progress stays connected when staff switch modules
 - One AI gateway with a model per task set in `.env` and provider fallback; RAG over documents and products with vector + keyword search
 - Two-channel call recording, transcribed per speaker and scored on 7 criteria for staff attitude
-- **76 test files** plus an end-to-end smoke test; two security reviews found **61 issues, all fixed**
+- Ely, the page agent: morning and evening tool-calling sessions that plan campaigns, schedule posts with AI images and answer comments; posting rules live in the tools' code, each session is capped at 15 calls / 3 minutes, and a broken session falls back to the fixed pipeline
+- Runs as a SaaS: an approved trial sign-up becomes the shop's own Docker Compose install with its own subdomain, HTTPS and nightly backups
+- CI starts the whole stack in Docker and runs every module's tests on each push; end-to-end flows run against fake AI, Zalo and Graph API
+
+Live at **[smartsale.top](https://smartsale.top)**
+
+### Ely Finance: personal finance assistant on Telegram · 2026 · *personal project, private repo*
+
+An assistant for people who are not good with money: it interviews the user, drafts a personal plan,
+logs spending from bank receipt emails on its own and checks in every evening.
+
+- Python 3.12 standard library only; my own Gemini function-calling agent loop (replacing OpenClaw, too heavy for the VM) over a SQLite ledger
+- The model never adds or subtracts: every number comes from a ledger tool; the model drafts plans and code simulates their consequences
+- Read-only IMAP parsing of Vietcombank receipts, deduplicated by order number; long-term memory with embeddings + keyword recall
+- Runs 24/7 on a GCE e2-micro (about $12/month), SSH over IAP, no public ports
 
 ### SenAI: real-time Vietnamese↔English meeting interpreter · 2026
 
@@ -100,7 +117,7 @@ FastAPI backend, the LiveKit meeting room, the translation pipeline, CI/CD and d
 - Blank repo to public production in **3 weeks**, on a spec-driven loop (16 design specs + 16 plans kept in the repo)
 - **about 220 ms** from the end of a sentence to the translation on screen; zero errors up to concurrency 8
 - Pluggable model router: self-hosted (Qwen3, F5-TTS on vLLM) or commercial APIs, switched at runtime with auto-fallback
-- PostgreSQL 16 + pgvector for glossary and document RAG; **37 UAT suites / 147 real non-mocked tests**
+- PostgreSQL 16 + pgvector for glossary and document RAG; UAT suites run against the real system with no mocks
 
 Live at **[app.senai.online](https://app.senai.online)**
 
@@ -113,7 +130,7 @@ DOCX generation. I handled the full stack, the AI orchestration and the infrastr
 
 - Celery + Redis job queue with zombie-job detection and recovery under load
 - 3-role permission model scoped per notary office for tenant isolation
-- Delivered over 3.5 months, covered by **43 test modules / 418 automated test cases**
+- Delivered over 3.5 months, with automated tests on the OCR flow, access control and document generation
 
 ### ASC Farm: agricultural production management · 2026
 
@@ -123,7 +140,7 @@ DOCX generation. I handled the full stack, the AI orchestration and the infrastr
 
 Web admin plus an offline-first mobile PWA, built to stay reliable in low-connectivity fields.
 
-- Headless Frappe v15 backend with an event-driven task engine, covered by **139 passing tests**
+- Headless Frappe v15 backend with an event-driven task engine, covered by automated tests
 - Anti-fraud completion photos (in-app camera + GPS + watermark) and an idempotent offline queue
 - Satellite heatmap (Leaflet + Esri), work calendar, notifications and step-by-step SOPs
 
@@ -138,8 +155,6 @@ AI agents write a lot of my code, so most of my effort goes into the process aro
 - Each feature goes through a brainstorm, a versioned design spec, an implementation plan, agent implementation and a real test run. Each system has one canonical spec, with no parallel versions.
 - Repo-level agent context (`CLAUDE.md` / `AGENTS.md`) pins the architecture, conventions and branch policy, so agents produce merge-ready code without being briefed again.
 - Every AI-written feature has to pass real UAT without mocks (live API, WebSocket and LiveKit calls). I run call-graph impact analysis before editing a symbol, and CI runs on every push.
-
-**704 automated / UAT test cases** authored across SenAI, Notarex and ASC Farm.
 
 ---
 
