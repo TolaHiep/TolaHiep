@@ -1,82 +1,125 @@
-<h1 align="center">Nguyen Manh Hiep</h1>
+<h1 align="center">
+  Hi <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="35" style="vertical-align:-4px;">, I'm Nguyen Manh Hiep
+</h1>
 
 <p align="center">
-  <b>Full-stack AI Engineer</b><br>
-  Hanoi, Vietnam · remote-ready
+  <a href="https://nguyenmanhhiep.info"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=640&lines=Full-stack+AI+Engineer;Real-time+systems+%C2%B7+LLM+agents+in+real+products;From+first+idea+to+production;3rd+Prize+%C2%B7+Vietnam+AI+Innovation+Challenge+2026" alt="Full-stack AI Engineer"></a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
+<table border="0" cellpadding="0" cellspacing="16" align="center" width="100%">
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <img src="./assets/lanyard.svg" width="340" alt="Nguyen Manh Hiep: developer ID badge">
+    </td>
+    <td width="62%" valign="top">
+      <h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28" style="vertical-align:-4px;"> About me</h2>
+      <ul>
+        <li>💻 Full-stack AI Engineer: React / Next.js, FastAPI, Node.js, PostgreSQL</li>
+        <li>🧭 I take a product from the first idea to day-to-day operation: requirements, architecture, backend, frontend, deployment, monitoring</li>
+        <li>🤖 LLM features and tool-calling AI agents inside real business workflows, with guard rails enforced in code</li>
+        <li>🎙️ Built <b>SenAI</b>: real-time Vietnamese↔English meeting interpretation, about 220 ms per sentence</li>
+        <li>🛒 Building <b>SmartSale</b>: chats, orders, calls and AI agents in one place for small Vietnamese shops</li>
+        <li>🏆 3rd Prize and Vietnam AI Stars Award, Vietnam AI Innovation Challenge 2026 (AI Singapore)</li>
+        <li>🔭 Going deeper into real-time architecture and production LLMs: model routing, evaluation, latency/cost budgets</li>
+        <li>🎓 BSc Computer Science, Hanoi University of Science and Technology (HUST), 2021-2026</li>
+        <li>📍 Hanoi, Vietnam · UTC+7 · remote-ready</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30f/512.gif" alt="🌏" width="28" style="vertical-align:-4px;"> Connect with me</h2>
+
+<p align="center">
+  <a href="https://nguyenmanhhiep.info"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fa90/512.gif" width="48" alt="Portfolio: nguyenmanhhiep.info"></a>&nbsp;
+  <a href="https://linkedin.com/in/hiepnm2003"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/TolaHiep"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>&nbsp;
+  <a href="mailto:Hiep.work@outlook.com"><img src="https://img.icons8.com/color/48/microsoft-outlook-2019.png" width="48" alt="Email: Hiep.work@outlook.com"></a>
+</p>
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="🛠️" width="28" style="vertical-align:-4px;"> Tech stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,nodejs,nestjs,express,python,fastapi,spring&perline=11" alt="Frontend and backend"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,sqlite,docker,nginx,githubactions,cloudflare,aws,gcp,linux&perline=11" alt="Data and DevOps">
+</p>
+
+<p align="center"><sub>Also: LiveKit / WebRTC · Celery · pgvector · MinIO · vLLM self-hosting · Claude Code</sub></p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" alt="📊" width="28" style="vertical-align:-4px;"> GitHub analytics</h2>
+
+<p align="center">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TolaHiep&theme=tokyonight" alt="Profile details">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TolaHiep&theme=tokyonight" alt="Most commit language">
+</p>
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" alt="🔥" width="28" style="vertical-align:-4px;"> Streak stats</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TolaHiep&theme=tokyonight&hide_border=true&background=0D1117&ring=7042F8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=B49BFF&dates=9D97C7" alt="GitHub streak">
+</p>
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" alt="🏆" width="28" style="vertical-align:-4px;"> GitHub trophies</h2>
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=TolaHiep&theme=tokyonight&title=-Stars,-Issues,-Reviews,-PullRequest&column=5&no-frame=true&no-bg=true&margin-w=6&cache_seconds=86400" alt="GitHub trophies">
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" alt="👾" width="28" style="vertical-align:-4px;"> Contribution space shooter</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TolaHiep/TolaHiep/output/game.gif" alt="A spaceship shooting down my contribution graph">
 </p>
 
 <p align="center">
-  <a href="https://nguyenmanhhiep.info"><img src="https://img.shields.io/badge/Portfolio-nguyenmanhhiep.info-0D6E8B?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/hiepnm2003"><img src="https://img.shields.io/badge/LinkedIn-hiepnm2003-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:Hiep.work@outlook.com"><img src="https://img.shields.io/badge/Email-Hiep.work%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
-  <a href="https://smartsale.top"><img src="https://img.shields.io/badge/Live%20product-smartsale.top-1F6FEB?style=flat-square&logo=icloud&logoColor=white" alt="SmartSale"></a>
-  <a href="https://app.senai.online"><img src="https://img.shields.io/badge/Live%20product-app.senai.online-E23E70?style=flat-square&logo=icloud&logoColor=white" alt="SenAI"></a>
+  <img src="https://raw.githubusercontent.com/TolaHiep/TolaHiep/output/profile-3d-contrib/profile-night-rainbow.svg" alt="My contributions as a 3D city">
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
 
-I am a Full-stack AI Engineer specialising in full-stack web applications and AI integration. I take a
-product from the first idea to day-to-day operation: requirements, architecture, backend and
-frontend, deployment and monitoring. The systems I have built include an online meeting room with
-real-time interpretation, admin dashboards, an OCR pipeline that fills in paperwork automatically,
-LLM features built into business workflows, and tool-calling AI agents that run inside guard rails
-enforced in code.
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" alt="🎯" width="28" style="vertical-align:-4px;"> Featured projects</h2>
 
-When I build a system, I focus on what keeps it stable once real users arrive: clear APIs,
-consistent data, a fallback when a component fails, and automated tests reliable enough that each
-update does not break existing features.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://smartsale.top"><img src="./assets/smartsale.jpg" width="100%" alt="SmartSale"></a>
+      <h3>SmartSale</h3>
+      <p>Zalo, Facebook and Instagram chat, orders, calls and livestream selling in one place, with AI that suggests replies and runs the shop page.</p>
+      <a href="https://smartsale.top"><b>smartsale.top →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://app.senai.online"><img src="./assets/senai.jpg" width="100%" alt="SenAI"></a>
+      <h3>SenAI</h3>
+      <p>Real-time Vietnamese↔English meeting interpreter: per-speaker ASR, translation, voice cloning, automatic minutes. 3rd Prize, VAIC 2026.</p>
+      <a href="https://app.senai.online"><b>app.senai.online →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/TolaHiep/asc-farm"><img src="./assets/asc-farm.jpg" width="100%" alt="ASC Farm"></a>
+      <h3>ASC Farm</h3>
+      <p>Agricultural production management: headless Frappe backend, React admin and an offline-first mobile PWA for fields with poor signal.</p>
+      <a href="https://github.com/TolaHiep/asc-farm"><b>Code →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nguyenmanhhiep.info/#work"><img src="./assets/ely-finance.jpg" width="100%" alt="Ely Finance"></a>
+      <h3>Ely Finance</h3>
+      <p>A personal finance assistant on Telegram: interviews you, drafts a plan, logs spending from bank receipts and checks in every evening.</p>
+      <a href="https://nguyenmanhhiep.info/#work"><b>Case study →</b></a>
+    </td>
+  </tr>
+</table>
 
-Right now I am going deeper into real-time architecture and production LLM integration: model
-routing, evaluation, and latency/cost budgets.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TolaHiep/portfolio/main/assets/screenshots/senai/third-prize.jpg" width="88%" alt="3rd Prize, Vietnam AI Innovation Challenge 2026">
-</p>
-<p align="center">
-  <i>3rd Prize and Vietnam AI Stars Award, Vietnam AI Innovation Challenge 2026 (AI Singapore)</i>
-</p>
-
-## Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA_offline--first-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![LiveKit](https://img.shields.io/badge/WebRTC_·_LiveKit-1E88E5?style=flat-square&logo=webrtc&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL_·_MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO_S3-C72E49?style=flat-square&logo=minio&logoColor=white)
-
-**DevOps & AI**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Amazon SES](https://img.shields.io/badge/Amazon_SES-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM_self--hosting-1A73E8?style=flat-square&logo=huggingface&logoColor=white)
-
----
-
-## Selected work
+<details>
+<summary><b>Read the engineering details of each project</b></summary>
 
 ### SmartSale: sales platform for small Vietnamese shops · 2026 · *personal project, private repo*
 
@@ -123,8 +166,6 @@ Live at **[app.senai.online](https://app.senai.online)**
 
 ### Notarex: notary document OCR & digitization · 2026 · *private repo*
 
-<img src="https://raw.githubusercontent.com/TolaHiep/portfolio/main/assets/screenshots/Notarex/e25-admin-dashboard.png" width="100%" alt="Notarex admin dashboard">
-
 AI OCR from scanned notarial records, online editing through JWT-secured OnlyOffice, and automatic
 DOCX generation. I handled the full stack, the AI orchestration and the infrastructure.
 
@@ -146,9 +187,9 @@ Web admin plus an offline-first mobile PWA, built to stay reliable in low-connec
 
 Code at **[github.com/TolaHiep/asc-farm](https://github.com/TolaHiep/asc-farm)**
 
----
+</details>
 
-## How I work with AI
+<h2><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" alt="🤖" width="28" style="vertical-align:-4px;"> How I work with AI</h2>
 
 AI agents write a lot of my code, so most of my effort goes into the process around them.
 
@@ -156,9 +197,12 @@ AI agents write a lot of my code, so most of my effort goes into the process aro
 - Repo-level agent context (`CLAUDE.md` / `AGENTS.md`) pins the architecture, conventions and branch policy, so agents produce merge-ready code without being briefed again.
 - Every AI-written feature has to pass real UAT without mocks (live API, WebSocket and LiveKit calls). I run call-graph impact analysis before editing a symbol, and CI runs on every push.
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <p align="center">
-  <b>BSc Computer Science</b>, Hanoi University of Science and Technology (HUST), 2021-2026<br>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="22" style="vertical-align:-4px;"> <i>"Build it so it keeps running once real users arrive."</i>
+</p>
+
+<p align="center">
   <a href="https://nguyenmanhhiep.info">nguyenmanhhiep.info</a> · <a href="mailto:Hiep.work@outlook.com">Hiep.work@outlook.com</a>
 </p>
