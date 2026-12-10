@@ -78,7 +78,22 @@ My part in the competing product: the whole frontend, most of the backend behind
       <a href="https://nguyenmanhhiep.info/#work"><img src="./assets/ely-finance.jpg" width="100%" alt="Ely Finance"></a>
       <h3>Ely Finance <sub>· 2026</sub></h3>
       <p>A personal finance assistant on Telegram for people who are not good with money: it gets to know you through an interview, builds a plan for you, logs spending from bank receipts on its own and checks in every evening about the day.</p>
-      <details><summary>View details</summary><p><b>Problem.</b> People new to money management drop expense apps because of manual entry, and generic advice does not fit their situation.</p><p><b>Solution.</b> A Telegram bot in plain Python on Gemini function calling. It reads Vietcombank receipts, interviews the user to build a personal plan, and does all money math in code.</p><p><b>Result.</b> Runs 24/7 on a VM for about $12 a month. Spending is logged automatically without duplicates, and the model never does arithmetic itself.</p><p><sub>Python 3.12 (stdlib) · SQLite · Telegram Bot API · Gemini (Vertex AI) · Function calling · Google Search grounding · Embeddings · IMAP · PWA · GCE + systemd · Tailscale</sub></p></details>
+      <details><summary>View details</summary><p><b>Problem.</b> People new to money management drop expense apps because of manual entry, and generic advice does not fit their situation.</p><p><b>Solution.</b> A Telegram bot in plain Python that runs on Gemini or Claude through function calling. It reads bank receipts and notifications, interviews the user to build a personal plan, and does all money math in code.</p><p><b>Result.</b> Runs 24/7 on an AWS Lightsail server shared with SenAI and SmartSale. Spending is logged automatically without duplicates, and the model never does arithmetic itself.</p><p><sub>Python 3.12 (stdlib) · SQLite · Telegram Bot API · Gemini (Vertex AI) · Claude on Amazon Bedrock · Function calling · Google Search grounding · Embeddings · IMAP · iOS Shortcuts · PWA · AWS Lightsail + systemd · Tailscale</sub></p></details>
+      <p><a href="https://nguyenmanhhiep.info/#work">Read the technical detail →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nguyenmanhhiep.info/#work"><img src="./assets/smartform.jpg" width="100%" alt="Smart Form"></a>
+      <h3>Smart Form <sub>· 2026</sub></h3>
+      <p>My HUST graduation project: a phone app that turns a paper form into a fillable one, fills it from your personal profile and exports Word or PDF. Forms come from a photo, a built-in template library, or AI drafting from a description.</p>
+      <details><summary>View details</summary><p><b>Problem.</b> Government forms make people copy the same personal details by hand, form after form.</p><p><b>Solution.</b> A React Native (Expo) app photographs a paper form, Gemini rebuilds it as a fillable form on a FastAPI server, and the app fills it from an encrypted profile and exports Word or PDF.</p><p><b>Result.</b> Gemini 3.1 Flash-Lite handles a form in about 10 seconds, with F1 0.894 and no dangerous errors on a 392-field evaluation set.</p><p><sub>React Native · Expo SDK 58 · Expo Router · Python · FastAPI · MongoDB · Gemini (Vertex AI) · Structured output · Mistral OCR · python-docx · LibreOffice · pypdfium2 · openpyxl · Fernet + scrypt</sub></p></details>
+      <p><a href="https://nguyenmanhhiep.info/#work">Read the technical detail →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Notarex <sub>· 2026</sub></h3>
+      <p>Digitises the notary office workflow: from a photo of a document to a filled Word form, with a human review step in between.</p>
+      <details><summary>View details</summary><p><b>Problem.</b> Staff typed dozens of fields from document photos into Word forms by hand, and every office uses its own set of forms.</p><p><b>Solution.</b> Admins upload a Word template and declare each field. AI OCR extracts the data with prompts built from that setup, staff review it, then export Word.</p><p><b>Result.</b> A new document type needs only configuration, no developer. The queue retries stuck jobs so no case gets stranded.</p><p><sub>Next.js 14 · TypeScript · FastAPI · SQLAlchemy async · PostgreSQL 16 · Celery · Redis · MinIO · OnlyOffice · Docker</sub></p></details>
       <p><a href="https://nguyenmanhhiep.info/#work">Read the technical detail →</a></p>
     </td>
   </tr>
@@ -97,12 +112,6 @@ My part in the competing product: the whole frontend, most of the backend behind
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Notarex <sub>· 2026</sub></h3>
-      <p>Digitises the notary office workflow: from a photo of a document to a filled Word form, with a human review step in between.</p>
-      <details><summary>View details</summary><p><b>Problem.</b> Staff typed dozens of fields from document photos into Word forms by hand, and every office uses its own set of forms.</p><p><b>Solution.</b> Admins upload a Word template and declare each field. AI OCR extracts the data with prompts built from that setup, staff review it, then export Word.</p><p><b>Result.</b> A new document type needs only configuration, no developer. The queue retries stuck jobs so no case gets stranded.</p><p><sub>Next.js 14 · TypeScript · FastAPI · SQLAlchemy async · PostgreSQL 16 · Celery · Redis · MinIO · OnlyOffice · Docker</sub></p></details>
-      <p><a href="https://nguyenmanhhiep.info/#work">Read the technical detail →</a></p>
-    </td>
     <td width="50%" valign="top">
       <h3>LexiPet <sub>· 2026</sub></h3>
       <p>A desktop vocabulary app: a pet wanders across your screen, now and then asks you a word that is due for review, then gets out of the way.</p>
